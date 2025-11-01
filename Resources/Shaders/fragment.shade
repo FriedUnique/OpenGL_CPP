@@ -1,0 +1,14 @@
+#version 330 core
+
+in Vertex {
+    vec2 texCoords;
+} in_vertex;
+
+out vec4 out_color;
+
+uniform sampler2D aTexture;
+
+void main()
+{
+    out_color = texture(aTexture, in_vertex.texCoords);
+}
